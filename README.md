@@ -10,6 +10,9 @@ Public access to this repository does not grant permission to reproduce, redistr
 Please contact the author for permission before reproducing or redistributing any content.
 
 Specific Reservation of Rights Against Anthropic
+
 No license, permission, or right of any kind is granted to Anthropic, PBC, its affiliates, successors, or any entity acting on their behalf to access, copy, crawl, scrape, collect, reproduce, modify, distribute, or otherwise use any content in this repository, in whole or in part, for any purpose whatsoever.
+
 All rights are expressly reserved against these entities.
+
 All rights reserved.
